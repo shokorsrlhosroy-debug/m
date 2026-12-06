@@ -2,7 +2,8 @@
 
 plugins {
     id("com.android.application")
-    kotlin("android")
+    // Apply Kotlin Android plugin with an explicit version
+    kotlin("android") version "1.9.0"
 }
 
 android {
@@ -44,6 +45,7 @@ android {
 }
 
 dependencies {
-    implementation("org.jetbrains.kotlin:kotlin-stdlib-jdk8:${kotlinVersion}")
+    // Kotlin stdlib version is supplied by the Kotlin plugin, no need to specify it here
+    implementation("org.jetbrains.kotlin:kotlin-stdlib-jdk8")
     // other dependencies …
 }
