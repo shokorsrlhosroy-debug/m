@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">DroidForge</string>
+    <string name="app_tagline">Android APK Builder &amp; Compiler</string>
+    <string name="api_settings_title">API Settings</string>
+    <string name="api_settings_subtitle">Set your keys once, before importing anything. Every key is stored encrypted on this device with Android KeyStore.</string>
+    <string name="github_title">GitHub</string>
+    <string name="github_subtitle">Where your projects are built</string>
+    <string name="github_token_label">GitHub Personal Access Token</string>
+    <string name="github_helper">Stored encrypted on this device with Android KeyStore. Needs \u0027repo\u0027 and \u0027workflow\u0027 scopes.</string>
+    <string name="ai_engine_title">AI Engine — Build Error Fixer</string>
+    <string name="ai_engine_subtitle">Powers automatic build-error repair</string>
+    <string name="ai_engine_desc">The selected engine powers Fix with AI (automatic build-error repair). Switch any time — each engine uses its own saved key.</string>
+</resources>
